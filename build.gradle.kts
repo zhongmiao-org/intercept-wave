@@ -86,7 +86,7 @@ dependencies {
     }
 
     implementation(libs.kotlinx.serialization.json)
-    implementation("org.java-websocket:Java-WebSocket:1.6.0")
+    implementation("org.java-websocket:Java-WebSocket:1.6.1")
 
     testImplementation(libs.junit)
     testImplementation(libs.opentest4j)
